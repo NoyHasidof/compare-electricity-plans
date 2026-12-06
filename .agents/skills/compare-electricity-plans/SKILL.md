@@ -1,6 +1,6 @@
 ---
 name: compare-electricity-plans
-description: Analyze household electricity consumption and compare current and alternative electricity supplier plans using connected email or utility portals, or user-provided bills and smart-meter CSV, Excel, or pasted data. Use for electricity bills, interval usage, time-of-use offers, weekday and weekend discounts, switching costs, net savings, and changes in household routines. Supports Israel Electric Corporation exports and other markets with verified tariff rules. Hebrew triggers include חשבונות חשמל, נתוני צריכה, מונה חכם, השוואת ספקי חשמל, and האם כדאי לעבור מסלול.
+description: Compare household electricity plans using bills and smart-meter data. Estimate net savings, compare day and night tariffs, and account for changes in household routines. השוואת מסלולי חשמל.
 ---
 
 # Compare Electricity Plans
