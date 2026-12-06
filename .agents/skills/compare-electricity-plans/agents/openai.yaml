@@ -1,0 +1,14 @@
+interface:
+  display_name: השוואת מסלולי חשמל
+  short_description: ניתוח צריכת חשמל והשוואת מסלולים לפי חיסכון בפועל
+  default_prompt: Use $compare-electricity-plans to analyze my electricity usage and
+    find the plan with the highest net savings for my household.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
